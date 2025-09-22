@@ -1,0 +1,1311 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<resources>
+
+<string name="AppName">کسشرگرام</string>
+
+<string name="TapToChangePhone">تغییر شماره تخمیت</string>
+
+<string name="TextSizeHeader">سایز کسشراتت</string>
+
+<string name="AutoNightTheme">حالت کیریه شب اتوماتیک</string>
+
+<string name="ChromeCustomTabs">مرورگر تخمی تلگرام</string>
+
+<string name="DirectShare">کستراک گذاری مستقیم </string>
+
+<string name="LargeEmoji">ایموجی کیری بزرگ</string>
+
+<string name="RaiseToSpeak">حالت بلند کن تا کس بگم</string>
+
+<string name="DistanceUnits">فاصله بر حسب </string>
+
+<string name="StickersAndMasks">استیکرای کیری و ماسک های تخمی</string>
+
+<string name="CreateNewThemeMenu">ساختن تم کسشر جدید</string>
+
+<string name="ThemeResetToDefaults">برگردوندن به هر عنی ک بوده</string>
+
+<string name="ChatListDefault">دو خطه سسکی</string>
+
+<string name="ChatListExpanded">سه خطه تخمی</string>
+
+<string name="CreateNewFilter">ساخت پوشه تخمی جدید</string>
+
+<string name="DataUsage">حافظه و استفاده از شبکه تخمی</string>
+
+<string name="StorageUsage">حافظه ی تخمیه مصرفیت</string>
+
+<string name="NetworkUsage">داده های تخمیه مصرفیت</string>
+
+<string name="ResetAutomaticMediaDownload">برگردوندنش به هر عنی که بوده از اول</string>
+
+<string name="ResetAutomaticMediaDownloadAlert">مطمئنی میخوای برگردونی به هر عنی که بوده؟ </string>
+
+<string name="AutoplayMedia">پخش خودکار رسانه های کیری زیر </string>
+
+<string name="AutoplayGIF">کس گیف ها</string>
+
+<string name="AutoplayVideo">فیلم سوپرا</string>
+
+<string name="Streaming">اسکیریم</string>
+
+<string name="EnableStreaming">اسکیریم فیلم سوپرا و ویس های تخمی</string>
+
+<string name="VoipUseLessData">کیری خب از نت کمتری برای سکس کال استفاده کن</string>
+
+<string name="VoipQuickReplies">جواب دادن با کسشر</string>
+
+<string name="EnableAllStreamingInfo">بعضی از فیلم سوپرا رو نمیشه اسکریم کنی چون کیفیتش پایینه</string>
+
+<string name="ReportSpamUser">سیکش کن😠</string>
+
+<string name="AddContactChat">افزودن این جقی </string>
+
+<string name="LanguageName">Rezantl</string>
+
+<string name="LanguageNameInEnglish">cr: Kirian</string>
+
+<string name="LanguageCode">fa_IR</string>
+
+<string name="YourPhone">شماره کیریت</string>
+
+<string name="StartText">میدونی دیگه باید چیکار کنی؟ :|</string>
+
+<string name="ChooseCountry">انتخاب خراب شده</string>
+
+<string name="WrongCountry">خو کسمغز کد سگدونی غلطه که</string>
+
+<string name="YourCode">کد شما</string>
+
+<string name="SentSmsCode">کد تایید رو برات فرستادم جقی</string>
+
+<string name="CallText">%1$d:%2$02d اگه کد نیومد زنگ میزنم بهت میگامت</string>
+
+<string name="Calling">دارم بهت زنگ میزنم میگامت</string>
+
+<string name="Code">کد</string>
+
+<string name="OtherSessions">دستگاه های کیریه فعال</string>
+
+<string name="AuthAnotherClient">اسکن کیری کد</string>
+
+<string name="ChangeChatBackground">تغییر پس زمینه ی سکس چت</string>
+
+<string name="ColorTheme"> رنگ تم تخمی</string>
+
+<string name="ThemeClassic">کلاکصیک</string>
+
+<string name="ThemeDay">روشن تخمی</string>
+
+<string name="ThemeDark">تیره کیری</string>
+
+<string name="ThemeNight">شبِ عنی</string>
+
+<string name="BubbleRadius">گوشه ی پیام کسشرت</string>
+
+<string name="ChatList">لیست مدل های کس چت</string>
+
+<string name="TerminateSessionInfo">دستگاهی که میخوای بگایی رو لمس کن</string>
+
+<string name="CurrentSession">دستگاه کیریه الانت</string>
+
+<string name="CreateNewFilterInfo">ساخت پوشه های تخمی برای گروه های سکسی و سکس چت های مختلف و عوض کردن شوتی بین آن ها</string>
+
+<string name="WrongNumber">خو کیر سیس شمارت اشتباهه که</string>
+
+<string name="DidNotGetTheCode">کد را دریافت نکردید ؟ به کیرم</string>
+
+<string name="YourName">نام کیریتون لطفا</string>
+
+<string name="RegisterText">فامیلیت چی بود پلشت ؟</string>
+
+<string name="FirstName">نــام ( الزامی)</string>
+
+<string name="LastName"> فامیلت(تخمته پر نکن)</string>
+
+<string name="CancelRegistration">نمینویسی به جهنم ازنام نویسی</string>
+
+<string name="Settings"> تنظیمات کیری</string>
+
+<string name="Contacts">مخـاطـبین کس کشت</string>
+
+<string name="NewGroup">گروه سکس جدید</string>
+
+<string name="Yesterday">دیروز</string>
+
+<string name="VoipGroupUnmute">کلیک کنی هر کسشری بگه برات اعلان میاد</string>
+
+<string name="ReportChat">چتو فیلتر کن و بگا بده</string>
+
+<string name="NoResult">نتیجه ای یافت نشد جقی</string>
+
+<string name="NoChats">هیچ کسی نگفتی</string>
+
+<string name="NoChatsHelp">‫خو کس کش چت مت نداری که هنوز برو تو مخاطبات شروع کن یکی رو بگا</string>
+
+<string name="WaitingForNetwork">منتظر نت کیری کم سرعت</string>
+
+<string name="Connecting">وایسا داره میاد</string>
+
+<string name="Updating">داره کسشراتو میاره</string>
+
+<string name="NewSecretChat">سکس چت با کونی</string>
+
+<string name="FontSizePreviewReply">سلام کونی کارم داشتی؟😐</string>
+
+<string name="FontSizePreviewLine1">سلام میدونی سازنده کسشرگرام کیه؟</string>
+
+<string name="FontSizePreviewLine2">آر ان تی ال کسکشه </string>
+
+<string name="NewChannel">جنده خونه جدید</string>
+
+<string name="AwaitingEncryption">چشم به راه %s تا آنلاین شود...</string>
+
+<string name="EncryptionRejected">نمیخواد نخواستم مخفیانه بگامش</string>
+
+<string name="EncryptionProcessing">تبادل کیر های رمزنگاری ...</string>
+
+<string name="EncryptedChatStartedOutgoing">%s اومد پنهونی کون بده.</string>
+
+<string name="EncryptedChatStartedIncoming">به گفتگوی سکسی پیوستید.</string>
+
+<string name="ClearHistory">ریدن به تاریخچه</string>
+
+<string name="DeleteChat">گفتگو را بگا بده</string>
+
+<string name="Calls">سکس کال ها</string>
+
+<string name="DeleteChatUser">ریدن به گفتگو کننده</string>
+
+<string name="HiddenName">نام</string>
+
+<string name="SelectChat">برگزیدن کس</string>
+
+<string name="PhotoTip">برای دیدن، فشرده و نگه دارید</string>
+
+<string name="CompatibilityChat">%1$s از یک نسخه قدیمی تلگرام استفاده می کند، برای همین تصاویر سرّی در حالت سازگار نمایش داده می شود . زمانی که %2$s تلگرام را به روز کند ، عکس هایی با تایمر 1 دقیقه یا کمتر در حالت \"ضربه بزنید و نگه دار تا ببینید\" شروع به کار می کنند، و هر موقع طرف مقابل از صفحه عکس بگیرد، شما مطلع میشوید.</string>
+
+<string name="SearchMessages">یافتن زر ها</string>
+
+<string name="Search">کسشر یاب</string>
+
+<string name="BlockUser">گاییدن این کسکش</string>
+
+<string name="SavedMessages">پیامای کیری که سیو کردی</string>
+
+<string name="NewBroadcastList">لیست سخن‌پراکنی نو</string>
+
+<string name="SearchMembers">جنده یاب</string>
+
+<string name="EnterListName">نام گذاری لیست</string>
+
+<string name="YouCreatedBroadcastList">لیست سخن‌پراکنی نویی برپا کردید</string>
+
+<string name="AddRecipient">برگزیدن مخاطب</string>
+
+<string name="KickFromBroadcast">از لیست سخن‌پراکنی، پاک کن</string>
+
+<string name="SelectFile">انتخاب فایل</string>
+
+<string name="FreeOfTotal">%1$s آزاد از %2$s</string>
+
+<string name="UnknownError">خطای ناشناخته</string>
+
+<string name="AccessError">خطای دسترسی</string>
+
+<string name="NoFiles">هیچ کسشری نیس</string>
+
+<string name="FileUploadLimit">اندازه فایل نباید بیش از %1$s باشد</string>
+
+<string name="NotMounted">خو کس کش مموری ننداختی روش ک</string>
+
+<string name="UsbActive">usbفعال</string>
+
+<string name="InternalStorage">حافظه داخلی کیرخر</string>
+
+<string name="ExternalStorage">حافظه خارجی</string>
+
+<string name="SystemRoot">کیریریشه سامانه</string>
+
+<string name="SdCard">کیریکارت حافظه</string>
+
+<string name="Folder">‫پوشه های کیری</string>
+
+<string name="Invisible">پنهان</string>
+
+<string name="Typing">میخواد کس بگه ...</string>
+
+<string name="Bio">تخم</string>
+
+<string name="IsTyping">قصد کون دادن داره...</string>
+
+<string name="AreTyping">الان کس میگن...</string>
+
+<string name="Filters">فایل های کیری</string>
+
+<string name="DataSettings">دیتای تخمی</string>
+
+<string name="PrivacySettings">حریم خصوصی جنده خانه</string>
+
+<string name="GotAQuestion">پرسش کیری</string>
+
+<string name="ChatTakePhoto">دوربین تخمی...</string>
+
+<string name="ChatGallery">گالری کیریت</string>
+
+<string name="ChatLocation">مکان تخمیت</string>
+
+<string name="ChatVideo"> ویدئوهای کیریت</string>
+
+<string name="ChatDocument"> فایل کیری</string>
+
+<string name="NoMessages">کصشری نیست </string>
+
+<string name="ForwardedMessage">پیام فرستاده شده</string>
+
+<string name="From">از</string>
+
+<string name="UseProxySponsor">اسپانسر کسکش</string>
+
+<string name="SearchInSettings">چی میخای سرچ کن</string>
+
+<string name="NoRecentSearches">@RezaNTL</string>
+
+<string name="SettingsNoRecent">@rezaNTL</string>
+
+<string name="ProxySettings">تنظیمات پروکصی</string>
+
+<string name="UseProxySettings">استفاده از پرو کصی</string>
+
+<string name="NoRecent">مورد تازه نیست</string>
+
+<string name="SaveToGifs">ذخیره توی گیفای سکس</string>
+
+<string name="CopyLink">کپی لینک کسشرگرام</string>
+
+<string name="Report">ریپورتش کن بگا بره</string>
+
+<string name="NewThemePreviewReply2">کونی کارم داشتی؟</string>
+
+<string name="Message">نوشتن کسشر شما</string>
+
+<string name="TypeMessage">‫کسشری بنویس</string>
+
+<string name="Recent">چیزای کیری که سرچ کردی</string>
+
+<string name="Message">یه کسشری بنویس</string>
+
+<string name="ProxyDetails">پروکصی جدید بساز</string>
+
+<string name="ShareMyContactInfo">شماره کیریم رو به اشتراک بزار</string>
+
+<string name="AddToContacts">‫افزودن به مخاطبین کس کش</string>
+
+<string name="EncryptedPlaceholderTitleIncoming">%sبه کس گویی سری فرا خوانده شدید </string>
+
+<string name="EncryptedPlaceholderTitleOutgoing">شما %s را به گفتگوی سکسی فراخواندید</string>
+
+<string name="EncryptedDescriptionTitle">کس گویی سری</string>
+
+<string name="EncryptedDescription1">رمزنگاری آخر به آخر را بکار بند!</string>
+
+<string name="EncryptedDescription2">هیچ ردی روی سرورها مگذار!</string>
+
+<string name="EncryptedDescription3">زمان سنج نابودساز خودکار!</string>
+
+<string name="EncryptedDescription4">نگذار کسی پیامها را بازفرستد!</string>
+
+<string name="YouWereKicked">دکمه سیک شما زده شد</string>
+
+<string name="YouLeft">رفتی از این گپ کیری بیرون</string>
+
+<string name="DeleteThisGroup">این گروه را بزدای!</string>
+
+<string name="DeleteThisChat">گفتگو را بگا بده</string>
+
+<string name="SlideToCancel">برای انصراف، بکشید</string>
+
+<string name="SaveToDownloads">ذخیره سوپر در دانلودهای سکسی</string>
+
+<string name="ApplyLocalizationFile">اینو بنداز به زبون های کیریم</string>
+
+<string name="UnsupportedAttachment">نوع پیوست پشتیبانی نمی شود</string>
+
+<string name="SetTimer">تنظیم زمان‌سنج نابود کننده‌ خودکار</string>
+
+<string name="ServiceNotifications">اطلاعیه‌های خدمات</string>
+
+<string name="MessageLifetimeChanged">%1$s زمان سنج را %2$s گذاشته</string>
+
+<string name="MessageLifetimeChangedOutgoing">زمان تایمر را %1$s گذاشتید</string>
+
+<string name="MessageLifetimeRemoved">%1$s زمان سنج را خاموش کرد</string>
+
+<string name="MessageLifetimeYouRemoved">زمان سنج را خاموش کردید</string>
+
+<string name="YouHaveNewMessage">یک کس شر جدید</string>
+
+<string name="NotificationMessageText">%1$s: %2$s</string>
+
+<string name="NotificationMessageNoText">%1$s واسه یه کس شعر نوشت</string>
+
+<string name="NotificationMessagePhoto">%1$s عکس جنده فرستاد</string>
+
+<string name="NotificationMessageVideo">%1$s برات فیلم سوپر فرستاد</string>
+
+<string name="NotificationMessageContact">%1$s شماره جنده بهت رسوند</string>
+
+<string name="NotificationMessageMap">%1$s برایتان جای کون دادنش را فرستاد</string>
+
+<string name="NotificationMessageDocument">%1$s برایتان کیر خر فرستاد</string>
+
+<string name="NotificationMessageAudio">%1$s برایتان صدای تخمیشو فرستاد</string>
+
+<string name="NotificationMessageSticker">%1$s یک استیکر برایتان فرستاد</string>
+
+<string name="NotificationMessageGroupText">%1$s @ %2$s: %3$s</string>
+
+<string name="NotificationMessageGroupNoText">%1$s یک پیام برای گروه %2$s فرستاد</string>
+
+<string name="NotificationMessageGroupPhoto">%1$s یک عکس برای گروه %2$s فرستاد</string>
+
+<string name="NotificationMessageGroupVideo">%1$s فیلم ننش را برای گروه %2$s فرستاد</string>
+
+<string name="NotificationMessageGroupContact">%1$s یک مخاطب برای گروه %2$s به اشتراک گذاشت</string>
+
+<string name="NotificationMessageGroupMap">%1$s جای کون دادنشو برای گروه %2$s فرستاد</string>
+
+<string name="NotificationMessageGroupDocument">%1$s گه برای گروه %2$s فرستاد</string>
+
+<string name="NotificationMessageGroupAudio">%1$s صدای تخمیشو برای گروه %2$s فرستاد</string>
+
+<string name="NotificationMessageGroupSticker">%1$s یک استیکر به گروه %2$s فرستاد</string>
+
+<string name="NotificationInvitedToGroup">%1$s شما را به کس خونه %2$s اد کرد!</string>
+
+<string name="NotificationEditedGroupName">%1$s نام کس خونه %2$s را دگرگون کرد!</string>
+
+<string name="NotificationEditedGroupPhoto">%1$s نمایه گروه %2$s را دگرگون کرد!</string>
+
+<string name="NotificationGroupAddMember">%1$s %3$s را به گروه %2$s فراخواند</string>
+
+<string name="NotificationGroupKickMember">%1$s %3$s را از گروه %2$s زدود!</string>
+
+<string name="NotificationGroupKickYou">%1$s شما را از گروه %2$sزدود!</string>
+
+<string name="NotificationGroupLeftMember">%1$s سیک خودش را زد%2$s!</string>
+
+<string name="NotificationContactJoined">%1$s به جقی ها پیوست !</string>
+
+<string name="NotificationUnrecognizedDevice">%1$s,\n ما پی برده ایم که دستگاه دیگری قصد پیوستن به حساب شما را دارد ، در %2$s\n\nDevice: %3$s\nLocation: %4$s\n\nIf اگر شما چنین نخواسته اید، به تنظیمات رفته و در بخش امنیت و حریم خصوصی بر روی خاتمه تمام sessions.\n\nSincerely,\nThe بزنید</string>
+
+<string name="NotificationContactNewPhoto">%1$s عکس عمشو را عوض کرد</string>
+
+<string name="Reply">پاسخ به کس شعرش</string>
+
+<string name="ReplyToGroup">پاسخ به %1$s</string>
+
+<string name="ReplyToUser">پاسخ به %1$s</string>
+
+<string name="NotificationMessagesPeopleDisplayOrder">%1$s %2$s</string>
+
+<string name="SelectContact">مخاطب را برگزینید</string>
+
+<string name="NoContacts">کسخلی نیست</string>
+
+<string name="InviteText">درود، بیایید به تلگرام برویم! : https://telegram.org/dl</string>
+
+<string name="TodayAt">امروز در</string>
+
+<string name="YesterdayAt">دیروز در</string>
+
+<string name="Online">در حال کون دادن</string>
+
+<string name="LastSeen">آخرین باری که کون داده</string>
+
+<string name="LastSeenDate">واپسین جق</string>
+
+<string name="InviteFriends">فراخوان دوستان جقی</string>
+
+<string name="GlobalSearch">جستجوی همگانی</string>
+
+<string name="Lately">اخیرا جق زده</string>
+
+<string name="WithinAWeek">یک هفته پیش جق زده</string>
+
+<string name="WithinAMonth"> یه ماهی میشه جق زده</string>
+
+<string name="ALongTimeAgo">خیلی وقت پیش جق زده!</string>
+
+<string name="NewMessageTitle">پیام نو</string>
+
+<string name="SendMessageTo">فرستادن پیام به ...</string>
+
+<string name="EnterGroupNamePlaceholder">نام این جنده خانه</string>
+
+<string name="GroupName">نام گروه</string>
+
+<string name="MembersCount">%1$d/%2$d جنده</string>
+
+<string name="SharedMedia">رسانه به اشتراک گذاشته شده</string>
+
+<string name="SETTINGS">اب بندیات</string>
+
+<string name="AddMember">افزودن جنده</string>
+
+<string name="DeleteAndExit">دکمه سیک</string>
+
+<string name="Notifications">اعلانات کیری</string>
+
+<string name="KickFromGroup">سیک کردن</string>
+
+<string name="ShareContact">شماره مخاطب جقی را به اشتراک بگذار</string>
+
+<string name="AddContact">افزودن به کسکش ها</string>
+
+<string name="AddContactTitle">افزودن مخاطب جقی</string>
+
+<string name="BlockContact">بگاش بده</string>
+
+<string name="EditContact">ادیت</string>
+
+<string name="DeleteContact">پاک کردن کصکش</string>
+
+<string name="PhoneHome">خانه</string>
+
+<string name="PhoneMobile">موبایل</string>
+
+<string name="PhoneWork">کار</string>
+
+<string name="PhoneOther">دیگر</string>
+
+<string name="PhoneMain">اصلی</string>
+
+<string name="StartEncryptedChat">مخفیانه کون هم بزاریم</string>
+
+<string name="CreateEncryptedChatError">خطایی رخ داده</string>
+
+<string name="EncryptionKey">کلید رمزنگاری</string>
+
+<string name="MessageLifetime">زمان سنج از بین برنده</string>
+
+<string name="ShortMessageLifetimeForever">خاموش</string>
+
+<string name="EncryptionKeyDescription">نفهمیدم چی میگه :|</string>
+
+<string name="NumberUnknown">نگاییدمش</string>
+
+<string name="Info">درباره این کسکش</string>
+
+<string name="Phone">تلفن این کسکش</string>
+
+<string name="Username">اینو بزنی کون مفتی میده</string>
+
+<string name="UsernamePlaceholder">نام کیربری</string>
+
+<string name="UsernameInUse">ببخشید ، این رمز کون دادن قبلا، برگزیده شده</string>
+
+<string name="UsernameInvalid">ببخشید، این رمز کون دادن، معتبر نیست</string>
+
+<string name="UsernameInvalidShort">رمز کون دادن، باید حداقل 5 کاراکتر باشد</string>
+
+<string name="UsernameInvalidLong"> کیری مقام مگه ریس جمهوری 32 تا بیشتر کارکتر انتخاب کردی</string>
+
+<string name="UsernameInvalidStartNumber">ببخشید، رمز کون دادن نمی تواند با عدد شروع بشود</string>
+
+<string name="UsernameHelp">کیر تو کیره ولش :|</string>
+
+<string name="UsernameChecking">در حال بررسی رمز کون دادن ...</string>
+
+<string name="UsernameAvailable">%1$s در دسترس</string>
+
+<string name="UsernameEmpty">هیچ کدام</string>
+
+<string name="ErrorOccurred">خطایی رخ داده</string>
+
+<string name="ResetNotificationsText">برگرداندن همه اعلان ها به حالت پیش فرض</string>
+
+<string name="TextSize">اندازه پیام متنی</string>
+
+<string name="UserBio">تجربیات این دیوث</string>
+
+<string name="AskAQuestion">بپرسید؟ ...(واژه گزینی تخمی : rezaNTL@</string>
+
+<string name="EditedMessage">کسشره ادیت شده :|</string>
+
+<string name="Proxy">پرو کصی</string>
+
+<string name="YourCode">کد شما</string>
+
+<string name="OtherSessions">دستگاه های کیریه فعال</string>
+
+<string name="AuthAnotherClient">اسکن کیری کد</string>
+
+<string name="TerminateSessionInfo">دستگاهی که میخوای بگایی رو لمس کن</string>
+
+<string name="CurrentSession">دستگاه کیریه الانت</string>
+
+<string name="EnableAnimations">فعال سازی پویانمایی</string>
+
+<string name="Unblock">دیگه نمیگامش</string>
+
+<string name="UnblockText">روی کاربر فشرده و نگه دارید تا آنبلاک شود</string>
+
+<string name="NoBlocked">کسی رو نگاییدی تا حالا</string>
+
+<string name="MessageNotifications">اعلانات پیام ها</string>
+
+<string name="Alert">هوی</string>
+
+<string name="MessagePreview">پیش نمایش پیام</string>
+
+<string name="GroupNotifications">اعلان های گروه</string>
+
+<string name="Sound"> صدای کیری </string>
+
+<string name="InAppNotifications">اعلان های نرم افزار</string>
+
+<string name="InAppSounds">صداهای داخل برنامه</string>
+
+<string name="InAppVibrate">لرزش داخل برنامه</string>
+
+<string name="Vibrate">ویبراتور</string>
+
+<string name="InAppPreview">پیش نمایش داخل برنامه</string>
+
+<string name="Reset">تنظیم مجدد</string>
+
+<string name="ResetAllNotifications">همه اعلانات را بازگردان</string>
+
+<string name="UndoAllCustom">برگرداندن همه تنظیمات و اعلانات سفارشی برای همه گروه ها و مخاطبین، به حالت نخست</string>
+
+<string name="NotificationsAndSounds">آه و ناله ها</string>
+
+<string name="BlockedUsers">گاییده شدگان توسط شما</string>
+
+<string name="LogOut">سیک کردن</string>
+
+<string name="NoSound">خفه</string>
+
+<string name="Default">پیش فرض</string>
+
+<string name="Support">کمک برای کص کردن</string>
+
+<string name="ChatBackground">پس زمینه گفتگو</string>
+
+<string name="MessagesSettings">پیام ها</string>
+
+<string name="SendByEnter">فرستادن با کصینتر</string>
+
+<string name="TerminateAllSessions">همه رو بگا</string>
+
+<string name="Events">رویدادها</string>
+
+<string name="ContactJoined">اومد که کون بده</string>
+
+<string name="Pebble">پبل</string>
+
+<string name="Language">زبان کسشر</string>
+
+<string name="AskAQuestionInfo">کس شعره ولی هر جور کیریته </string>
+
+<string name="AskButton">پرسش</string>
+
+<string name="TelegramFaq">پرسشهای رایج تلگرام</string>
+
+<string name="ChangeChatBackground">تغییر پس زمینه ی سکس چت</string>
+
+<string name="ColorTheme"> رنگ تم تخمی</string>
+
+<string name="ThemeClassic">کلاکصیک</string>
+
+<string name="ThemeDay">روشن تخمی</string>
+
+<string name="ThemeDark">تیره کیری</string>
+
+<string name="ThemeNight">شبِ عنی</string>
+
+<string name="BubbleRadius">گوشه ی پیام تخمیت</string>
+
+<string name="ChatList">لیست مدل های کصچت</string>
+
+<string name="TelegramFaqUrl">https://t.me/rezantl</string>
+
+<string name="DeleteLocalization">پاک کردن فایل زبان؟</string>
+
+<string name="IncorrectLocalization">فایل زبان بگا رفته</string>
+
+<string name="Enabled">فعال</string>
+
+<string name="Disabled">غیرفعال</string>
+
+<string name="NotificationsService">خدمات اعلانات</string>
+
+<string name="NotificationsServiceDisableInfo">اگر گوگل پلی برای اعلانات کافی است،می توانید خدمات اعلان ها را غیرفعال کنید . البته ما پیشنهاد می کنیم این گزینه فعال بماند تا برنامه در حال اجرا باشد و اعلان ها را فورا نشان دهد.</string>
+
+<string name="SortBy">چیدمان با...</string>
+
+<string name="ImportContacts">افزودن جنده</string>
+
+<string name="SortFirstName">نام</string>
+
+<string name="AddAccount">افزودن حساب کیری</string>
+
+<string name="ShowNotificationsFor">نمایش ناله ها برای</string>
+
+<string name="Alert">نمایش ناله ها</string>
+
+<string name="SortLastName">نام خانوادگی</string>
+
+<string name="LedColor">رنگ ال ای دی</string>
+
+<string name="PopupNotification">اعلان های پاپ آپ</string>
+
+<string name="NoPopup">بدون پاپ آپ</string>
+
+<string name="AllAccounts">همه حساب های تخمی</string>
+
+<string name="NotificationsForChats">ناله ها برای چت ها</string>
+
+<string name="NotificationsChannels">جنده خانه ها</string>
+
+<string name="NotificationsPrivateChats">سکس چت pv</string>
+
+<string name="BadgeNumberShow">کیر</string>
+
+<string name="NotificationsGroups">گروه های سکسی</string>
+
+<string name="VoipNotificationSettings">سکس کال ها</string>
+
+<string name="VoipSettingsRingtone">زنگ تخمی</string>
+
+<string name="OnlyWhenScreenOn">تنها هنگامی که صفحه روشن است</string>
+
+<string name="OnlyWhenScreenOff">تنها هنگامی که صفحه خاموش است</string>
+
+<string name="AlwaysShowPopup">نمایش همیشگی پاپ آپ</string>
+
+<string name="BadgeNumber">شمارنده نشانگر</string>
+
+<string name="Short">کوتاه</string>
+
+<string name="Long">بلند</string>
+
+<string name="SystemDefault">پیش فرض سیستم</string>
+
+<string name="SettingsDefault">تنظیمات پیش فرض</string>
+
+<string name="AutomaticMediaDownload">بزن شب مفتی دان شه</string>
+
+<string name="WhenUsingMobileData">از نت سیم کیری</string>
+
+<string name="WhenConnectedOnWiFi">از نت مودم تخمیت</string>
+
+<string name="WhenRoaming">رومینگ گاییدی؟</string>
+
+<string name="NoMediaAutoDownload">هیچ دانلودی نداشتی برار</string>
+
+<string name="SaveToGallerySettings">بنداز تو گالری سکسیم</string>
+
+<string name="EditName">ویرایش نام</string>
+
+<string name="NotificationsPriority">اولویت</string>
+
+<string name="NotificationsPriorityDefault">پیش فرض</string>
+
+<string name="NotificationsPriorityLow">کم</string>
+
+<string name="NotificationsPriorityHigh">زیاد</string>
+
+<string name="NotificationsPriorityMax">حداکثر</string>
+
+<string name="RepeatNotificationsNever">هیچ وقت</string>
+
+<string name="RepeatNotifications">تکرار اطلاعیه تا حد گایش</string>
+
+<string name="PhoneNumberHelp">شما می توانید اینجا شماره تلگرامتان را تغییر دهید ، اکانتتان و تمام داده های مجازی یا ابری — پیام ها ، فیلم ها ، مخاطبین ، فایل ها ، می خواهید به شماره نو انتقال دهید \n\n<b>مهم:</b> تمامی اطلاعات تماس دریافت خواهد شد روی <b>شماره نو</b> شما . تمامی شماره ها اضافه خواهند شد به غیر از آنان که مسدود بوده اند .</string>
+
+<string name="PhoneNumberAlert">تمامی مخاطبین تلگرام خود را روی شماره نو دریافت کنید ، شماره های کسانی که گفتگو می کردید و آنهایی که حسابشان را بلاک نکردید می توانید بدست آورید</string>
+
+<string name="PhoneNumberChange">تغییر شماره</string>
+
+<string name="ChangePhoneNewNumber">شماره ی نو</string>
+
+<string name="ChangePhoneHelp">یک پیامک به شماره نو با کد تاییدیه فرستاده می شود</string>
+
+<string name="ChangePhoneNumberOccupied">در حال حاضر به %1$s حساب تلگرام متصل است ، لطفا این حساب را پیش از مهاجرت به حساب نو حذف کنید</string>
+
+<string name="NotificationsOther">دیگر</string>
+
+<string name="NoMedia">رسانه مشترکی وجود ندارد</string>
+
+<string name="Map">نقشه</string>
+
+<string name="Satellite">ماهواره</string>
+
+<string name="Hybrid">هیبرید</string>
+
+<string name="MetersAway">متر فاصله تا کیر</string>
+
+<string name="KMetersAway">کیلومتر فاصله تا کیر</string>
+
+<string name="SendLocation">فرستادن مکان کون دادن</string>
+
+<string name="ShareLocation">اینجا دارم کون میدم به همه بگو</string>
+
+<string name="ShowAllMedia">نمایش همه رسانه ها</string>
+
+<string name="SaveToGallery">بنداز تو گالری کیریم</string>
+
+<string name="Of">%1$d از %2$d</string>
+
+<string name="Gallery">گالری</string>
+
+<string name="AllPhotos">همه عکسای سکسی</string>
+
+<string name="NoPhotos">عکسی نیست</string>
+
+<string name="PleaseDownload">اول رسانه ها را دانلود کن</string>
+
+<string name="NoRecentPhotos">تصاویر نوین وجود ندارند</string>
+
+<string name="NoRecentGIFs">بدون تصاویر متحرک نو</string>
+
+<string name="SearchImages">جستجوی وب</string>
+
+<string name="SearchGifs">جستجوی تصاویر متحرک</string>
+
+<string name="SearchImagesTitle">جستجوی وب</string>
+
+<string name="SearchGifsTitle">جستجوی تصاویر متحرک</string>
+
+<string name="CropImage">برش تصویر</string>
+
+<string name="PrivacyAndSecurity">داده های کیری</string>
+
+<string name="PrivacyTitle">حریم عمومی :))</string>
+
+<string name="Folders">پوشه های تخمی</string>
+
+<string name="Devices">دستگاه های کیری</string>
+
+<string name="PrivacyLastSeen">واپسین باری که دیده شده</string>
+
+<string name="DataAndStorage">داده های تخمی</string>
+
+<string name="LastSeenEverybody">همه</string>
+
+<string name="LastSeenContacts">مخاطبین من</string>
+
+<string name="LastSeenNobody">هیچ کس</string>
+
+<string name="LastSeenEverybodyMinus">همه (-%1$d)</string>
+
+<string name="LastSeenContactsPlus">مخاطبین من (+%1$d)</string>
+
+<string name="LastSeenContactsMinus">مخاطبین من (-%1$d)</string>
+
+<string name="LastSeenContactsMinusPlus">مخاطبین من (-%1$d, +%2$d)</string>
+
+<string name="LastSeenNobodyPlus">هیچ کس (+%1$d)</string>
+
+<string name="ChatSettings">تنظیمات سکس چت</string>
+
+<string name="SecurityTitle">امنیت</string>
+
+<string name="DeleteAccountTitle">حساب کاربریمو خودکار بگا بده!</string>
+
+<string name="DeleteAccountIfAwayFor">اگر تا این مدت کون ندادم</string>
+
+<string name="DeleteAccountHelp">اگر شما وارد تلگرام در یک دوره ای نشوید ، تمامی مخاطبین و پیام های شما زدوده می شود.</string>
+
+<string name="DeleteAccountNowConfirmation">گاییدن حساب کاربری!؟</string>
+
+<string name="LastSeenHelp">دگرگونی اینکه چه کسی می تواند واپسین بازدید شما را ببیند</string>
+
+<string name="LastSeenTitle">چه کسی می تواند واپسین بازدید شما را ببیند ؟</string>
+
+<string name="AddExceptions">افزودن استثنا</string>
+
+<string name="CustomHelp">شما قادر به مشاهده واپسین بازدید افرادی که ازدوستانتان نیستند ، نخواهید بود و ما زمان تقریبی آنها را در اختیارتان قرار می دهیم ، مانند مثال (به تازگی، در عرض یک هفته ظرف یک ماه)</string>
+
+<string name="AlwaysShareWith">همواره با وی به اشتراک بگذار</string>
+
+<string name="NeverShareWith">هرگز با وی به اشتراک نگذار</string>
+
+<string name="CustomShareSettingsHelp">این تنظیمات جایگزین مقادیر بالا می شود</string>
+
+<string name="AlwaysShareWithTitle">همواره به اشتراک بگذار</string>
+
+<string name="AlwaysShareWithPlaceholder">همواره با اینها به اشتراک بگذار</string>
+
+<string name="NeverShareWithTitle">هرگزبه اشتراک نگذار</string>
+
+<string name="AddProxy">اضافه کردن پرو کصی</string>
+
+<string name="ConnectingToProxy">وایسا پرو کصی وصل شه</string>
+
+<string name="ConnectProxy">پروکصی وصل شد</string>
+
+<string name="DeleteProxy">پروکصی سیک شه؟؟؟</string>
+
+<string name="Proxy">پروکصی</string>
+
+<string name="ProxyConnections">اتصالات پرو کصی</string>
+
+<string name="NeverShareWithPlaceholder">هرگزبا اینها به اشتراک نگذار</string>
+
+<string name="EmpryUsersPlaceholder">افزودن کاربران</string>
+
+<string name="PrivacyFloodControlError">متاسفیم ، درخواست های بسیاری داریم ، به همین دلیل نمی تونیم تنظیمات حریم خصوصی را تغییر دهیم، لطفا شکیبا باشید.</string>
+
+<string name="ClearOtherSessionsHelp">از همه دستگاه ها به جز این خارج شو</string>
+
+<string name="RemoveFromListText">روی کاربر بزنید و نگهدارید تا زدوده شود</string>
+
+<string name="EditVideo">ویرایش سوپر</string>
+
+<string name="OriginalVideo">سوپر اصلی</string>
+
+<string name="EditedVideo">سوپر ویرایش شده</string>
+
+<string name="SendingVideo">با نت کیری دارم زور میزنم که بفرستم فیلمتو</string>
+
+<string name="CompressVideo">حجم ندارم کم حجم کن این فیلم سکسی رو</string>
+
+<string name="Next">بعدی</string>
+
+<string name="Back">قبلی</string>
+
+<string name="Done">انجام شد</string>
+
+<string name="Open">باز</string>
+
+<string name="Terminate">بنداز بیرون باو</string>
+
+<string name="TerminateAllSessions">همه اکانتارو بگا بدع بنداز بیرون از اکت</string>
+
+<string name="TerminateSessionText">دابش مطمئنی میخای اکانتو بندازی بیرون؟</string>
+
+<string name="ReportHint">کصشرتو تیز بنویس باید برم کوبص بدم</string>
+
+<string name="GlobalAttachMediaRestricted">"دابش این کیریا ریدن تو تنظیمات نمیتونی چیزی بفرستی"</string>
+
+<string name="Cancel">نه</string>
+
+<string name="Add">افزودن</string>
+
+<string name="Edit">ادیت</string>
+
+<string name="Send">بفرست</string>
+
+<string name="Call">کال</string>
+
+<string name="Copy">کپی</string>
+
+<string name="Delete">پاک کردن</string>
+
+<string name="Forward">برا یه جقی دیگه بفرس</string>
+
+<string name="Retry">تلاش دوباره</string>
+
+<string name="ReportInfo">دابش مگه نمیخای چنلشو بگا بدی؟ اینجا دگه چی میخای بنویسی :/</string>
+
+<string name="ForwardTo">بفرس برا...</string>
+
+<string name="FromCamera">از دوربین کیریت</string>
+
+<string name="NobodyLikesSpam3">کصخل ریپ شدی که . رو گزینه زیر بزن ببین تا کی ریپی😂</string>
+
+<string name="MoreInfo">کلیک کن ببینی</string>
+
+<string name="FromGalley">از گالری</string>
+
+<string name="DeletePhoto">زدودن عکس</string>
+
+<string name="Set">تنظیم کن</string>
+
+<string name="OK">حله چشاته</string>
+
+<string name="ActionKickUser">un1 un2 دکمه سیکش را زد</string>
+
+<string name="ActionLeftUser">un1 از گروه سیک کرد</string>
+
+<string name="ActionAddUser">un1 un2 را افزود</string>
+
+<string name="ActionRemovedPhoto">un1 نمایه گروه را زدود!</string>
+
+<string name="ActionChangedPhoto">un1 نمایه گروه را دگرگون کرد!</string>
+
+<string name="ActionChangedTitle">un1 اسم گروه را به un2 دگرگون کرد!</string>
+
+<string name="ActionCreateGroup">un1 گروه را ساخت</string>
+
+<string name="ActionYouKickUser">un2 را بگا!</string>
+
+<string name="ActionYouLeftUser">از گروه سیک کردید!</string>
+
+<string name="ActionYouAddUser">un2 را افزودید</string>
+
+<string name="ActionYouRemovedPhoto">نمایه گروه را پاک کردید!</string>
+
+<string name="ActionYouChangedPhoto">نمایه گروه را دگرگون کردید!</string>
+
+<string name="ActionYouChangedTitle">نام گروه را به un2 دگرگون کردید!</string>
+
+<string name="ActionYouCreateGroup">جنده خانه ساختید!</string>
+
+<string name="ActionKickUserYou">un1 شما را سیک کرد!</string>
+
+<string name="ActionAddUserYou">un1 شما را افزود</string>
+
+<string name="UnsuppotedMedia">این پیام را نمی توانید با این نسخه تلگرام ببینید . کسکش گدا اپدیت بزن ! http://telegram.org/update</string>
+
+<string name="AttachPhoto">عکس سکسی</string>
+
+<string name="AttachVideo">فیلم سوپر</string>
+
+<string name="AttachLocation">مکان کیری</string>
+
+<string name="AttachContact">شماره جنده</string>
+
+<string name="ShareSendTo">بفرس برا...</string>
+
+<string name="Comment">کصشر(بنویس اول)</string>
+
+<string name="AttachDocument">فایل کیری</string>
+
+<string name="AttachSticker">استیکرای کصشری</string>
+
+<string name="AttachAudio">صدا</string>
+
+<string name="MarkAsUnread">نشان ب عنوان نگاییده</string>
+
+<string name="FromYou">خود کونیت</string>
+
+<string name="ActionTakeScreenshootYou">شما یک عکس از صفحه گرفتید....مخاطب هم فهمید! اینجا عکس گرفتن خوب نیست.</string>
+
+<string name="ActionTakeScreenshoot">un1 آگاه باشید یک نمایه از صفحه گرفت !</string>
+
+<string name="InvalidPhoneNumber">شماره تلفن همراه اشتباه است</string>
+
+<string name="CodeExpired">کد بگا رفته دوباره وارد شوید</string>
+
+<string name="TelegramFAQ">Cr:@rezaNTL</string>
+
+<string name="TelegramFaq">Cr:@rezaNTL</string>
+
+<string name="TelegramFaqUrl">https://t.me/rezaNTL</string>
+
+<string name="FloodWait">خیلی تلاش کردید یه فیلم سوپر ببین،یه جق بزن ... بعد !</string>
+
+<string name="InvalidCode">کد نامعتبر</string>
+
+<string name="InvalidFirstName">نام نامعتبر</string>
+
+<string name="InvalidLastName">نام خانوادگی نامعتبر</string>
+
+<string name="Loading">بارگذاری....</string>
+
+<string name="NoPlayerInstalled">شما هیچ برنامه ای برای پخش فیلم ندارید یکی نصب کنید بعد ادامه دهید.</string>
+
+<string name="NoMailInstalled">لطفاً یک ایمیل به sms@telegram.org بفرستید و درباره مشکل ما را مطلع کنید.</string>
+
+<string name="NoHandleAppInstalled">شما هیچ برنامه برای باز کردن \'%1$s\', ندارید. باید یکی نصب کنید.</string>
+
+<string name="InviteUser">این کسخل که تلگرام نداره برو بش بگو تلگرام بریزه</string>
+
+<string name="AreYouSure" xmlns:NS1="http://www.w3.org/2001/XMLSchema-instance" NS1:nil="true"/>
+
+<string name="AddToTheGroup">%1$s را به گروه می افزایید ؟ شمار پیام های پیشین برای فرستادن :</string>
+
+<string name="ForwardMessagesTo">مایلید پیام ها را به %1$s بفرستید ؟</string>
+
+<string name="SendMessagesTo">پیام ها به %1$s فرستاده شود؟</string>
+
+<string name="AreYouSureLogout">سیک میکنید ؟ \n\nNote شما می توانید تلگرام را در تمام دستگاههای خود بطور یکپارچه استفاده کنید ، با خروج از سیستم ، چت های امنیتی از بین خواهد رفت .</string>
+
+<string name="AreYouSureSessions">واقعا میخوای همشو به گا بدی ؟</string>
+
+<string name="AreYouSureDeleteAndExit">مطمئنید برای پاک کردن و سیک کردن؟</string>
+
+<string name="AreYouSureDeleteThisChat">مطمئنید برای پاک کردن این گفتگو؟</string>
+
+<string name="AreYouSureShareMyContactInfo">مطمئنید برای دیدن دیگراطلاعات تماستان؟</string>
+
+<string name="AreYouSureBlockContact">مطمئنید برای بلاک کردن طرف؟</string>
+
+<string name="AreYouSureUnblockContact">مطمئنید برای نگاییدن دائم؟</string>
+
+<string name="AreYouSureDeleteContact">مطمئنید برای پاک کردن طرف؟</string>
+
+<string name="AreYouSureSecretChat">مطمئنید برای برپایی یک گفتگوی پنهانی؟</string>
+
+<string name="AreYouSureRegistration">مطمئنید برای پاک کردن ممبر؟</string>
+
+<string name="AreYouSureClearHistory">مطمئنید برای به گا تاریخچه؟</string>
+
+<string name="AreYouSureDeleteMessages">مطمئنید برای پاک کردن%1$s ؟</string>
+
+<string name="SendMessagesToGroup">پیام‌ها به %1$s فرستاده شود؟</string>
+
+<string name="ForwardMessagesToGroup">پیام‌ها به %1$s فروارد شود؟</string>
+
+<string name="FeatureUnavailable">ما لیاقت نداریم این امکان را توی ایران پشتیبانی کنیم ! تو رو خدا ما را ببخشید . شرمنده ایم !</string>
+
+<string name="Page1Title">کسشرگرام</string>
+
+<string name="Page2Title">زودانزال</string>
+
+<string name="Page3Title">مفتی</string>
+
+<string name="Page4Title">امن</string>
+
+<string name="Page5Title">قدرتمند</string>
+
+<string name="Page6Title">بر پایه ابری</string>
+
+<string name="Page7Title">خصوصی</string>
+
+<string name="Page1Message"><b>سریع ترین</b> برنامه پیارم رسان جهان .<br/> <b>رایگان</b> و <b>امن</b></string>
+
+<string name="Page2Message"><b>تلگرام</b> خیلی سریع تر از <br/>دیگران برنامه می فرستد</string>
+
+<string name="Page3Message"><b>تلگرام</b> همواره رایگان است و تبلیغی ندارد<br/>هیچ هزینه اشتراکی نمی خواهد</string>
+
+<string name="Page4Message"><b>تلگرام</b> پیام های شما را <br/>از حمله هکرها حفظ می کند</string>
+
+<string name="Page5Message"><b>تلگرام</b> هیچ محدودیتی برای <br/>حجم فایل ها و گفتگو ها ندارد</string>
+
+<string name="Page6Message"><b>تلگرام</b>به شما این اجازه را میدهد که<br/>با دستگاه های مختلف وصل شوید</string>
+
+<string name="Page7Message"><b>تلگرام</b> پیام ها را به طور حیرت آوری <br/>رمز نگاری می کند و شما می توانید آنها را از بین ببرید</string>
+
+<string name="StartMessaging">شروع پیام رسانی</string>
+
+<string name="Online_zero">%1$d آنلاین</string>
+
+<string name="Online_one">%1$d آنلاین</string>
+
+<string name="Online_two">%1$d آنلاین</string>
+
+<string name="Online_few">%1$d آنلاین</string>
+
+<string name="Online_many">%1$d آنلاین</string>
+
+<string name="Online_other">%1$d آنلاین</string>
+
+<string name="Members_zero">بدون جنده</string>
+
+<string name="Members_one">%1$d جنده</string>
+
+<string name="Members_two">%1$d جنده</string>
+
+<string name="Members_few">%1$d جنده</string>
+
+<string name="Members_many">%1$d جنده</string>
+
+<string name="Members_other">%1$d جنده</string>
+
+<string name="DialogPin">تخم پاپیونی کردن</string>
+
+<string name="DialogUnpin">فرود تخم</string>
+
+<string name="FilterAddTo">اضافه کردن به پوشه تخمی</string>
+
+<string name="AndMoreTyping_zero">و %1$d کس کش دیگر می نویسند</string>
+
+<string name="AndMoreTyping_one">و %1$d کس کش دیگر می نویسند</string>
+
+<string name="AndMoreTyping_two">و %1$d ۲کسکش دیگر می نویسند</string>
+
+<string name="AndMoreTyping_few">و %1$d چند کس کش دیگر می نویسند</string>
+
+<string name="AndMoreTyping_many">و %1$d کلی کس کش دیگر می نویسند</string>
+
+<string name="AndMoreTyping_other">و %1$d جنده دیگر می نویسند</string>
+
+<string name="NewMessages_zero">پیام نویی نیست</string>
+
+<string name="NewMessages_one">%1$d پیام نو</string>
+
+<string name="NewMessages_two">%1$d پیام نو</string>
+
+<string name="NewMessages_few">%1$d پیام نو</string>
+
+<string name="NewMessages_many">%1$d پیام نو</string>
+
+<string name="NewMessages_other">%1$d پیام نو</string>
+
+<string name="messages_zero">بدون پیام</string>
+
+<string name="messages_one">%1$d پیام</string>
+
+<string name="messages_two">%1$d پیام</string>
+
+<string name="messages_few">%1$d پیام</string>
+
+<string name="messages_many">%1$d پیام</string>
+
+<string name="messages_other">%1$d پیام</string>
+
+<string name="FromContacts_zero">از هیچ مخاطب</string>
+
+<string name="FromContacts_one">از %1$d مخاطب</string>
+
+<string name="FromContacts_two">از %1$d مخاطب</string>
+
+<string name="FromContacts_few">از %1$d مخاطب</string>
+
+<string name="FromContacts_many">از %1$d مخاطب</string>
+
+<string name="FromContacts_other">از %1$d مخاطب</string>
+
+<string name="Seconds_zero">%1$d ثانیه</string>
+
+<string name="Seconds_one">%1$d ثانیه</string>
+
+<string name="Seconds_two">%1$d ثانیه</string>
+
+<string name="Seconds_few">%1$d ثانیه</string>
+
+<string name="Seconds_many">%1$d ثانیه</string>
+
+<string name="Seconds_other">%1$d ثانیه</string>
+
+<string name="Minutes_zero">%1$d دقیقه</string>
+
+<string name="Minutes_one">%1$d دقیقه</string>
+
+<string name="Minutes_two">%1$d دقیقه</string>
+
+<string name="Minutes_few">%1$d دقیقه</string>
+
+<string name="Minutes_many">%1$d دقیقه</string>
+
+<string name="Minutes_other">%1$d دقیقه</string>
+
+<string name="Hours_zero">%1$d ساعت</string>
+
+<string name="Hours_one">%1$d ساعت</string>
+
+<string name="Hours_two">%1$d ساعت</string>
+
+<string name="Hours_few">%1$d ساعت</string>
+
+<string name="Hours_many">%1$d ساعت</string>
+
+<string name="Hours_other">%1$d ساعت</string>
+
+<string name="Days_zero">%1$d روز</string>
+
+<string name="Days_one">%1$d روز</string>
+
+<string name="Days_two">%1$d روز</string>
+
+<string name="Days_few">%1$d روز</string>
+
+<string name="Days_many">%1$d روز</string>
+
+<string name="Days_other">%1$d روز</string>
+
+<string name="Weeks_zero">%1$d هفته</string>
+
+<string name="Weeks_one">%1$d هفته</string>
+
+<string name="Weeks_two">%1$d هفته</string>
+
+<string name="Weeks_few">%1$d هفته</string>
+
+<string name="Weeks_many">%1$d هفته</string>
+
+<string name="Weeks_other">%1$d هفته</string>
+
+<string name="Months_zero">%1$d ماه</string>
+
+<string name="Months_one">%1$d ماه</string>
+
+<string name="Months_two">%1$d ماه</string>
+
+<string name="Months_few">%1$d ماه</string>
+
+<string name="Months_many">%1$d ماه</string>
+
+<string name="Months_other">%1$d ماه</string>
+
+<string name="Years_zero">%1$d سال</string>
+
+<string name="Years_one">%1$d سال</string>
+
+<string name="Years_two">%1$d سال</string>
+
+<string name="Years_few">%1$d سال</string>
+
+<string name="Years_many">%1$d سال</string>
+
+<string name="Years_other">%1$d سال</string>
+
+<string name="Users_zero">%1$d کاربر</string>
+
+<string name="Users_one">%1$d کاربر</string>
+
+<string name="Users_two">%1$d کاربر</string>
+
+<string name="Users_few">%1$d کاربر</string>
+
+<string name="Users_many">%1$d کاربر</string>
+
+<string name="Users_other">%1$d کاربر</string>
+
+<string name="formatterMonth">MMM dd</string>
+
+<string name="formatterYear">dd.MM.yy</string>
+
+<string name="formatterYearMax">dd.MM.yyyy</string>
+
+<string name="chatDate">MMMM d</string>
+
+<string name="chatFullDate">MMMM d, yyyy</string>
+
+<string name="formatterWeek">EEE</string>
+
+<string name="formatterDay24H">HH:mm</string>
+
+<string name="formatterDay12H">h:mm a</string>
+
+<string name="formatDateAtTime">%1$s در %2$s</string>
+
+<string name="Subscribers_few">%1$d ممبر کسخل</string>
+<string name="Subscribers_many">%1$d ممبر کسخل</string>
+<string name="Subscribers_one">%1$d ممبر کسخل</string>
+<string name="Subscribers_other">%1$d ممبر کسخل</string>
+<string name="Subscribers_two">%1$d ممبر کسخل</string>
+<string name="Subscribers_zero">%1$d ممبر اوبی</string>
+<string name="OnlineCount_few">%1$d  دارن کون میدن</string>
+<string name="OnlineCount_many">%1$d  دارن کون میدن</string>
+<string name="OnlineCount_one">%1$d داره کون میده</string>
+<string name="OnlineCount_other">%1$d  دارن کون میدن</string>
+<string name="OnlineCount_two">%1$d  دارن کون میدن</string>
+<string name="OnlineCount_zero">%1$d  دارن کون میدن</string>
+<string name="CommentsCount_few">%1$d کس شر</string>
+<string name="CommentsCount_many">%1$d کس شر</string>
+<string name="CommentsCount_one">%1$d کس شر</string>
+<string name="CommentsCount_other">%1$d کس شر</string>
+<string name="CommentsCount_two">%1$d کس شر</string>
+<string name="CommentsCount_zero">%1$d کسشر</string>
+<string name="CommentsNoNumber_few">کسشر</string>
+<string name="CommentsNoNumber_many">کسشر</string>
+<string name="CommentsNoNumber_one">کسشر</string>
+<string name="CommentsNoNumber_other">کسشر</string>
+<string name="CommentsNoNumber_two">کسشر</string>
+<string name="CommentsNoNumber_zero">کسشر</string>
+<string name="CommentsTitle">کسشرای مردم</string>
+<string name="Comments_few">%1$d کسشر</string>
+<string name="Comments_many">%1$d کسشر</string>
+<string name="Comments_one">%1$d کسشر</string>
+<string name="Comments_other">%1$d کسشر</string>
+<string name="Comments_two">%1$d کسشر</string>
+<string name="Comments_zero">%1$d کسشر</string>
+
+</resources>
